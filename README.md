@@ -1,17 +1,17 @@
 # Open Source Contributions
 
-A tracker for all my open source pull requests and issues across organizations like CircuitVerse, Keploy, Zulip, Konflux-CI, urunc-dev, and more.
+A tracker for all my open source pull requests and issues across organizations like CircuitVerse, Microcks, Meshery, Keploy, Zulip, Konflux-CI, urunc-dev, SHAP, and more.
 
 ## Stats
 
 | Metric | Count |
 |--------|-------|
-| Total PRs | 57 |
-| Merged | 28 |
+| Total PRs | 70 |
+| Merged | 35 |
 | Open | 22 |
-| Closed | 7 |
-| Total Issues | 32 |
-| Orgs Contributed To | 9 |
+| Closed | 13 |
+| Total Issues | 34 |
+| Orgs Contributed To | 12 |
 
 ## Files
 
